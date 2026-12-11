@@ -52,7 +52,7 @@ pip install -r requirements.txt
 
 **Encadré par :** Pr. Othmane FARHAOUI
 
-**Établissement :** Faculté des Sciences et Techniques d'Errachidia
+**Établissement :** Faculté des Sciences d'Errachidia
 
 **Année universitaire :** 2026–2027
 
