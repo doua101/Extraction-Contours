@@ -13,7 +13,7 @@ L'objectif est de comprendre le fonctionnement de ces méthodes, d'appliquer les
 - Kaoutar BENLAHCEN
 
 **Encadré par :** Pr. Othmane FARHAOUI  
-**Établissement :** Faculté des Sciences et Techniques d'Errachidia  
+**Établissement :** Faculté des Sciences d'Errachidia  
 **Année universitaire :** 2026–2027
 
 ## 3. Technologies et bibliothèques utilisées
